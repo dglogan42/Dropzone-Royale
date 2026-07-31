@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <title>Dropzone Royale — Linux Battle Royale</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="app">
+    <canvas id="game"></canvas>
+
+    <div id="hud" class="hidden">
+      <div id="alive">Alive: <span id="alive-n">100</span></div>
+      <div id="zone-t">Zone: <span id="zone-sec">—</span></div>
+      <div id="kill-n">Kills: <span id="kills">0</span></div>
+      <div id="hp-bar"><div id="hp-fill"></div></div>
+      <div id="armor-bar"><div id="armor-fill"></div></div>
+      <div id="weapon">—</div>
+      <div id="ammo">—</div>
+      <div id="msg"></div>
+      <canvas id="minimap" width="160" height="160"></canvas>
+      <div id="crosshair">+</div>
+    </div>
+
+    <div id="menus" class="open">
+      <section id="screen-title" class="screen active">
+        <h1>DROPZONE ROYALE</h1>
+        <p class="tag">Linux-native battle royale · fan-inspired loop</p>
+        <p class="sub">Drop · Loot · Survive the zone · Be the last standing</p>
+        <button class="btn primary" id="btn-play">DROP IN</button>
+        <button class="btn" id="btn-howto">HOW TO PLAY</button>
+        <p class="fine">Original open-source game. Not affiliated with PUBG, Krafton, or Valve.<br/>Inspired by battle-royale design (Steam app 578080 genre).</p>
+      </section>
+      <section id="screen-howto" class="screen">
+        <h2>How to play</h2>
+        <ul>
+          <li><b>WASD</b> — move · <b>Mouse</b> — aim · <b>LMB</b> — fire</li>
+          <li><b>E</b> — pick up loot · <b>R</b> — reload · <b>1–3</b> weapon slots</li>
+          <li><b>F</b> / <b>Q</b> — heal / boost (if you have kits)</li>
+          <li><b>Space</b> (drop phase) — jump from plane</li>
+          <li>Stay inside the white safe zone — blue zone burns</li>
+          <li>Loot crates &amp; ground drops · eliminate rivals · last alive wins</li>
+        </ul>
+        <button class="btn primary" id="btn-back">BACK</button>
+      </section>
+      <section id="screen-result" class="screen">
+        <h2 id="result-title">Chicken… wait, Victory?</h2>
+        <p id="result-detail"></p>
+        <button class="btn primary" id="btn-again">PLAY AGAIN</button>
+        <button class="btn" id="btn-menu">MENU</button>
+      </section>
+    </div>
+  </div>
+  <script src="js/game.js"></script>
+</body>
+</html>

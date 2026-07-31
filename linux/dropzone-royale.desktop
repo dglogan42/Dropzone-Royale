@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Dropzone Royale
+Comment=Linux-native battle royale (offline, original)
+Exec=PLACEHOLDER/scripts/run-linux.sh
+Path=PLACEHOLDER
+Icon=applications-games
+Terminal=false
+Categories=Game;ActionGame;

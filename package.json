@@ -1,0 +1,11 @@
+{
+  "name": "dropzone-royale-linux",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Linux-native battle royale (original). Genre-inspired; not affiliated with PUBG/Krafton.",
+  "scripts": {
+    "start": "python3 -m http.server 8765 --bind 127.0.0.1 --directory www",
+    "linux": "./scripts/run-linux.sh"
+  },
+  "license": "MIT"
+}
